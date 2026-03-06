@@ -1,0 +1,1 @@
+![img.png](lab1.png)
